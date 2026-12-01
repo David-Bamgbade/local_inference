@@ -1,0 +1,21 @@
+[project]
+name = "inference"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "David-Bamgbade", email = "davidbamgbade082@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "huggingface-hub>=2.5.0",
+    "llama-cpp-python>=0.3.38",
+    "psutil>=7.2.2",
+]
+
+[project.scripts]
+inference = "inference:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
